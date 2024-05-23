@@ -26,7 +26,10 @@ Whether you're a student looking to enhance your skills, an educator interested 
 Stay Updated
 Regular updates and new modules are added as the field evolves. Keep checking back to find new content and learning opportunities.
 
-[Ethereum Node Curriculum (1).pdf](https://github.com/The-NYC-Node-Project/Curriculum/files/15419406/Ethereum.Node.Curriculum.1.pdf)
-[Engineering Track_ Building a Blockchain Node.pdf](https://github.com/The-NYC-Node-Project/Curriculum/files/15419423/Engineering.Track_.Building.a.Blockchain.Node.pdf)
-[Embeddings and Machine Learning for Financial Market Analysis (4).pdf](https://github.com/The-NYC-Node-Project/Curriculum/files/15419425/Embeddings.and.Machine.Learning.for.Financial.Market.Analysis.4.pdf)
+[Ethereum Node Curriculum (1).pdf](https://github.com/The-NYC-Node-Project/Curriculum/files/15419406/Ethereum.Node.Curriculum.1.pdf) 
+
+[Engineering Track_ Building a Blockchain Node.pdf](https://github.com/The-NYC-Node-Project/Curriculum/files/15419423/Engineering.Track_.Building.a.Blockchain.Node.pdf) 
+
+[Embeddings and Machine Learning for Financial Market Analysis (4).pdf](https://github.com/The-NYC-Node-Project/Curriculum/files/15419425/Embeddings.and.Machine.Learning.for.Financial.Market.Analysis.4.pdf) 
+
 [Analyst and Engineering tracks integration with OER courses.pdf](https://github.com/The-NYC-Node-Project/Curriculum/files/15419427/Analyst.and.Engineering.tracks.integration.with.OER.courses.pdf)
