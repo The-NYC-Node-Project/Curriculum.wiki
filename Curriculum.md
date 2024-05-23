@@ -7,12 +7,12 @@ We aim to provide a comprehensive, accessible, and practical learning experience
 
 Curriculum Tracks
 
-Engineering: Dive into the fundamentals and advanced concepts of software engineering, focusing on building robust applications and systems.
-Data Analytics: Explore data interpretation, statistical analysis, and predictive modeling to drive decision-making processes.
-AI/ML Integration: Learn the intricacies of artificial intelligence and machine learning, integrating these technologies to innovate and solve complex problems.
+* Engineering: Dive into the fundamentals and advanced concepts of software engineering, focusing on building robust applications and systems.
+* Data Analytics: Explore data interpretation, statistical analysis, and predictive modeling to drive decision-making processes.
+* AI/ML Integration: Learn the intricacies of artificial intelligence and machine learning, integrating these technologies to innovate and solve complex problems.
+
 Learning Materials
 Our curriculum includes a variety of materials designed to support learning:
-
 Interactive tutorials
 Project-based assignments
 Video lectures from industry experts
@@ -25,3 +25,8 @@ Whether you're a student looking to enhance your skills, an educator interested 
 
 Stay Updated
 Regular updates and new modules are added as the field evolves. Keep checking back to find new content and learning opportunities.
+
+[Ethereum Node Curriculum (1).pdf](https://github.com/The-NYC-Node-Project/Curriculum/files/15419406/Ethereum.Node.Curriculum.1.pdf)
+[Engineering Track_ Building a Blockchain Node.pdf](https://github.com/The-NYC-Node-Project/Curriculum/files/15419423/Engineering.Track_.Building.a.Blockchain.Node.pdf)
+[Embeddings and Machine Learning for Financial Market Analysis (4).pdf](https://github.com/The-NYC-Node-Project/Curriculum/files/15419425/Embeddings.and.Machine.Learning.for.Financial.Market.Analysis.4.pdf)
+[Analyst and Engineering tracks integration with OER courses.pdf](https://github.com/The-NYC-Node-Project/Curriculum/files/15419427/Analyst.and.Engineering.tracks.integration.with.OER.courses.pdf)
